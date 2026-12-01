@@ -35,7 +35,7 @@ contrast is the point: an instrument that always alerts observes nothing.
 — why the record matters more than the verdict, what the tool cannot see, and how
 to check every claim.
 
-**Status: v0.4.** Two modes: passive observation (no code executed) and
+**Status: v0.4 — feature-complete.** Two modes: passive observation (no code executed) and
 behavioural collection (server executed inside a network namespace, with canary
 credentials). No clustering yet, and no attribution ever.
 See [ROADMAP](docs/ROADMAP.md) for what is deliberately missing and why.
@@ -232,6 +232,31 @@ objects, TLP:CLEAR, deterministic UUIDv5 identifiers).
 Rationale, false-positive behaviour and interpretation for each check:
 [docs/CHECKS.md](docs/CHECKS.md). Drift rules (`DRIFT-001`, `DRIFT-002`) are in
 [docs/DRIFT.md](docs/DRIFT.md).
+
+## Project status
+
+**Feature-complete at v0.4.0.** The scope described above is implemented, tested
+and documented. The `0.x` version is deliberate: it makes no API-stability
+promise, and there is no 1.0 commitment to maintain it indefinitely.
+
+**Maintenance mode.** Security and correctness fixes only; no new features are
+planned. Issues and pull requests are read, but a response may take a while.
+
+**Deliberately out of scope**, with the reasoning in the [roadmap](docs/ROADMAP.md):
+
+- Cross-platform behavioural mode: needs a container backend, not a flag.
+- A corpus at ecosystem scale: needs consent, not more code.
+- Attribution: requires evidence this method cannot produce.
+- A security score: would collapse observation and inference into one number.
+
+**What would justify more work**, in order:
+
+1. A consented case study with a named maintainer.
+2. A Docker backend, so behavioural analysis works on macOS and Windows.
+3. Distribution outside GitHub: trusted publishing on npm, or signed binaries.
+
+If you want to pick any of those up, open an issue first so the scope is agreed
+before the code.
 
 ## Documentation
 

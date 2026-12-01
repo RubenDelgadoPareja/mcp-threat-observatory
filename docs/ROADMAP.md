@@ -1,8 +1,11 @@
 # Roadmap
 
+This roadmap is not a commitment. See **Project status** in the README for what is
+maintained today.
+
 Ordered by what makes the records more useful, not by what is most fun to build.
 
-## v0.1 — Passive observation (current)
+## v0.1 — Passive observation (done)
 
 - [x] Streamable HTTP handshake, unauthenticated
 - [x] Nine checks across auth, metadata, schema, interoperability, composition
